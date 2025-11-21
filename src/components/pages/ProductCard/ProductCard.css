@@ -1,0 +1,59 @@
+.pc-card { 
+    background:white; 
+    border-radius:8px; 
+    padding:16px; 
+    box-shadow:0 1px 3px rgba(0,0,0,.04); 
+    display:flex; 
+    flex-direction:column; 
+    gap:8px; 
+}
+
+.pc-head { 
+    display:flex; 
+    justify-content:space-between; 
+    align-items:flex-start; 
+}
+
+.pc-head h3 { 
+    margin:0; 
+    font-size:16px; 
+}
+
+.pc-edit { 
+    background:none; 
+    border:none; 
+    cursor:pointer; 
+    color:#2563eb; 
+}
+
+.pc-price { 
+    font-size:20px; 
+    color:#2563eb; 
+    font-weight:700; 
+}
+
+.badge { 
+    padding:3px 8px; 
+    border-radius:999px; 
+    font-size:12px; 
+}
+
+.badge.high { 
+    background:#ecfccb; 
+    color:#365314; 
+}
+
+.badge.medium { 
+    background:#fff7ed; 
+    color:#92500c; 
+}
+
+.badge.low { 
+    background:#fee2e2; 
+    color:#991b1b; 
+}
+
+.pc-desc { 
+    color:#374151; 
+    font-size:13px; 
+}
